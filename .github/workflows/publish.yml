@@ -1,0 +1,14 @@
+# Checks the lessons, and publishes them when they reach main. The steps are in learn-rs.
+name: publish
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  lessons:
+    uses: zuujis-learn/learn-rs/.github/workflows/lessons.yml@main
+    permissions:
+      contents: write

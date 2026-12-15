@@ -1,0 +1,99 @@
+title = "The planets"
+summary = "Meet the eight planets going round the Sun."
+order = 1
+stage = "Start here"
+checked = "2026-12-14"
+
+[[source]]
+title = "NASA Science: About the Planets"
+url = "https://science.nasa.gov/solar-system/planets/"
+
+[[step]]
+title = "Eight planets"
+text = "Eight planets travel round the Sun. Going outward they are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. The picture shows their order. It is not to scale: the real sizes and distances are very different."
+figure = "planets"
+
+[[step]]
+title = "The four inner planets"
+text = "Mercury, Venus, Earth and Mars are closest to the Sun. They have solid surfaces you could stand on. Earth, our home, is third."
+
+[[step]]
+title = "The four outer planets"
+text = "Jupiter and Saturn are gas giants. Uranus and Neptune are ice giants. None of the four has a hard surface."
+
+[[step]]
+title = "Biggest and smallest"
+text = "Jupiter is the largest planet. Mercury is the smallest, and it is also the nearest to the Sun."
+
+[[step]]
+title = "What about Pluto?"
+text = "Pluto used to be called the ninth planet. In 2006 astronomers decided it is a dwarf planet."
+
+[practice]
+generator = "written"
+
+[[practice.question]]
+prompt = "Which planet is nearest to the Sun?"
+answer = "Mercury"
+wrong = ["Venus", "Earth", "Mars"]
+why = "Mercury is first from the Sun."
+
+[[practice.question]]
+prompt = "Which planet do we live on, counting out from the Sun?"
+answer = "Third"
+wrong = ["First", "Second", "Fourth"]
+why = "The order starts Mercury, Venus, Earth."
+
+[[practice.question]]
+prompt = "Which is the largest planet?"
+answer = "Jupiter"
+wrong = ["Saturn", "Neptune", "Earth"]
+why = "Jupiter is the largest; Saturn is second."
+
+[[practice.question]]
+prompt = "Which is the smallest planet?"
+answer = "Mercury"
+wrong = ["Mars", "Venus", "Neptune"]
+why = "Mercury is the smallest planet."
+
+[[practice.question]]
+prompt = "Which planet is farthest from the Sun?"
+answer = "Neptune"
+wrong = ["Uranus", "Saturn", "Jupiter"]
+why = "Neptune is eighth, the most distant planet."
+
+[[practice.question]]
+prompt = "Which planet comes just after Mars?"
+answer = "Jupiter"
+wrong = ["Saturn", "Venus", "Earth"]
+why = "Mars is fourth and Jupiter is fifth."
+
+[[practice.question]]
+prompt = "Which planet is second from the Sun?"
+answer = "Venus"
+wrong = ["Mercury", "Earth", "Mars"]
+why = "Mercury is first, then Venus."
+
+[[practice.question]]
+prompt = "Which of these is an ice giant?"
+answer = "Uranus"
+wrong = ["Jupiter", "Saturn", "Mars"]
+why = "The ice giants are Uranus and Neptune."
+
+[[practice.question]]
+prompt = "Which of these has a solid surface?"
+answer = "Mars"
+wrong = ["Jupiter", "Saturn", "Neptune"]
+why = "Mars is one of the four inner planets, which have solid surfaces."
+
+[[practice.question]]
+prompt = "How many planets go round the Sun in our solar system?"
+answer = "8"
+wrong = ["7", "9", "10"]
+why = "There are eight. Pluto is counted as a dwarf planet."
+
+[[practice.question]]
+prompt = "What is Pluto called now?"
+answer = "A dwarf planet"
+wrong = ["A star", "A moon", "A gas giant"]
+why = "In 2006 Pluto was reclassified as a dwarf planet."
