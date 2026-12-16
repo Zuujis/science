@@ -6,7 +6,8 @@ The Science lessons of [Zuujis Learn](https://learn.zuujis.com), a free app that
 - `lessons/`: one file per lesson.
 
 To add or fix a lesson, follow
-[CONTRIBUTING](https://github.com/zuujis-learn/learn-rs/blob/main/CONTRIBUTING.md). Every fact must be correct and
-checked against the source named in the lesson. A change to `main` is checked and then published automatically.
+[CONTRIBUTING](https://gitea.zuujis.com/zuujis-learn/learn-rs/src/branch/main/CONTRIBUTING.md). Every fact must be correct and
+checked against the source named in the lesson. The app reads `main` directly, so a change
+there is live the next time the app is opened.
 
 Licence: [CC BY-SA 4.0](LICENSE.md).
