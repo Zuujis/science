@@ -1,0 +1,112 @@
+title = "The water cycle"
+summary = "How water goes up into the sky and comes back down, again and again."
+order = 3
+stage = "Next step"
+checked = "2026-12-17"
+
+[[source]]
+title = "Wikipedia: Water cycle"
+url = "https://en.wikipedia.org/wiki/Water_cycle"
+
+[[step]]
+title = "Up into the air"
+text = "The Sun warms water in seas, lakes and rivers. Some of it turns into a gas, water vapor, and rises into the air. This is called evaporation."
+
+[step.check]
+prompt = "What turns water into water vapor in seas and lakes?"
+answer = "The Sun's heat"
+wrong = ["The wind", "The Moon", "Fish"]
+why = "Energy from the Sun warms the water and it evaporates."
+
+[[step]]
+title = "Clouds"
+text = "High up, the air is colder. The water vapor turns back into tiny drops of liquid water. Lots of these drops together make a cloud. This is called condensation."
+
+[step.check]
+kind = "type"
+prompt = "Water vapor turning back into tiny drops is called ..."
+answer = "condensation"
+accept = ["condensing"]
+why = "Condensation turns water vapor into drops of liquid, making clouds."
+
+[[step]]
+title = "Back down"
+text = "When the drops in a cloud grow big enough, they fall. Most falls as rain. Some falls as snow, hail or sleet. This is called precipitation."
+
+[step.check]
+prompt = "Which of these is precipitation?"
+answer = "Snow"
+wrong = ["A cloud", "Water vapor", "A puddle drying up"]
+why = "Rain, snow, hail and sleet falling from clouds are all precipitation."
+
+[[step]]
+title = "Back to the sea"
+text = "Rain falls into the sea or onto land. On land, some water runs over the ground into rivers, and rivers carry water toward the sea. Then the Sun warms it again."
+
+[[step]]
+kind = "fact"
+title = "Round and round"
+text = "The water cycle goes on and on: evaporation, condensation, precipitation, and water running back to the sea."
+
+[step.check]
+kind = "order"
+prompt = "Put the water cycle in order, starting with water in the sea."
+items = ["Evaporation", "Condensation", "Precipitation", "Running back to the sea"]
+why = "Water rises as vapor, makes clouds, falls, and flows back."
+
+[practice]
+generator = "written"
+
+[[practice.question]]
+prompt = "What is it called when water turns into water vapor and rises?"
+answer = "Evaporation"
+wrong = ["Condensation", "Precipitation", "Freezing"]
+why = "Evaporation turns liquid water into water vapor."
+
+[[practice.question]]
+prompt = "What is a cloud made of?"
+answer = "Tiny drops of water"
+wrong = ["Smoke", "Cotton", "Dust only"]
+why = "Water vapor turns into tiny drops, and many drops make a cloud."
+
+[[practice.question]]
+prompt = "Rain, snow, hail and sleet are all kinds of ..."
+answer = "Precipitation"
+wrong = ["Evaporation", "Condensation", "Melting"]
+why = "Water falling from clouds is precipitation."
+
+[[practice.question]]
+prompt = "Where does the energy for evaporation mostly come from?"
+answer = "The Sun"
+wrong = ["The Moon", "The stars", "The wind"]
+why = "Sunlight warms the water."
+
+[[practice.question]]
+kind = "type"
+prompt = "Water falling from clouds is called ..."
+answer = "precipitation"
+why = "Rain, snow, hail and sleet are precipitation."
+
+[[practice.question]]
+prompt = "Most precipitation falls as ..."
+answer = "Rain"
+wrong = ["Hail", "Sleet", "Fog"]
+why = "Most water falls back as rain."
+
+[[practice.question]]
+prompt = "What carries water from the land toward the sea?"
+answer = "Rivers"
+wrong = ["Clouds only", "Mountains", "Trees"]
+why = "Water runs over the ground into rivers, and rivers flow toward the sea."
+
+[[practice.question]]
+kind = "order"
+prompt = "Put these in order: water going up and coming down."
+items = ["Evaporation", "Condensation", "Precipitation"]
+why = "Water rises as vapor, turns into cloud drops, then falls."
+
+[[practice.question]]
+prompt = "Why does water vapor turn into drops high in the sky?"
+answer = "The air up there is colder"
+wrong = ["The air up there is hotter", "The Moon pulls it", "Birds catch it"]
+why = "Colder air makes water vapor condense into drops."

@@ -1,0 +1,118 @@
+title = "Solid, liquid and gas"
+summary = "Three ways stuff can be, and how it changes from one to another."
+order = 2
+stage = "Start here"
+checked = "2026-12-17"
+
+[[source]]
+title = "OpenStax Chemistry 2e, 1.2 Phases and Classification of Matter"
+url = "https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter"
+
+[[source]]
+title = "Wikipedia: State of matter"
+url = "https://en.wikipedia.org/wiki/State_of_matter"
+
+[[step]]
+title = "Solids"
+text = "A solid keeps its own shape. A stone, a spoon and an ice cube are solids. Put a stone in a cup and it stays stone-shaped."
+
+[step.check]
+prompt = "Which of these is a solid?"
+answer = "A wooden block"
+wrong = ["Milk", "Steam", "Rain"]
+why = "A wooden block keeps its own shape, so it is a solid."
+
+[[step]]
+title = "Liquids"
+text = "A liquid flows. Pour water into a cup and it takes the shape of the cup. Pour it into a bowl and it takes the shape of the bowl. There is still the same amount of water."
+
+[step.check]
+prompt = "You pour juice from a tall glass into a wide bowl. What happens to its shape?"
+answer = "It takes the shape of the bowl"
+wrong = ["It stays the shape of the glass", "It turns into a solid", "It disappears"]
+why = "A liquid takes the shape of whatever holds it."
+
+[[step]]
+title = "Gases"
+text = "A gas spreads out to fill all of its container. The air in a balloon is a gas. It fills the whole balloon, whatever its shape."
+
+[step.check]
+prompt = "Which of these is a gas?"
+answer = "The air in a balloon"
+wrong = ["A pebble", "Orange juice", "A pencil"]
+why = "Air spreads out to fill the whole balloon."
+
+[[step]]
+kind = "example"
+title = "Water can be all three"
+text = "Ice is solid water. Warm it and it melts into liquid water. Freeze liquid water and it turns back into ice. Water as a gas is called water vapor."
+
+[step.check]
+kind = "order"
+prompt = "Put these in order: ice warming up until it becomes a gas."
+items = ["Ice", "Liquid water", "Water vapor"]
+why = "Ice melts into liquid water, and liquid water can turn into water vapor."
+
+[[step]]
+kind = "fact"
+title = "Melting and freezing"
+text = "Melting turns a solid into a liquid. Freezing turns a liquid into a solid."
+
+[practice]
+generator = "written"
+
+[[practice.question]]
+prompt = "Which keeps its own shape?"
+answer = "A solid"
+wrong = ["A liquid", "A gas"]
+why = "A solid has a shape of its own. Liquids and gases take the shape of their container."
+
+[[practice.question]]
+prompt = "Which spreads out to fill its whole container?"
+answer = "A gas"
+wrong = ["A solid", "A liquid"]
+why = "A gas fills all of the space it is in."
+
+[[practice.question]]
+prompt = "Which flows and takes the shape of its container, but keeps the same amount?"
+answer = "A liquid"
+wrong = ["A solid", "A gas"]
+why = "A liquid flows into the shape of its container."
+
+[[practice.question]]
+prompt = "What is ice?"
+answer = "Solid water"
+wrong = ["A gas", "Liquid water", "Water vapor"]
+why = "Ice is water as a solid."
+
+[[practice.question]]
+kind = "type"
+prompt = "A solid turning into a liquid is called ..."
+answer = "melting"
+accept = ["melt", "melts"]
+why = "Melting turns a solid into a liquid, like ice into water."
+
+[[practice.question]]
+kind = "type"
+prompt = "A liquid turning into a solid is called ..."
+answer = "freezing"
+accept = ["freeze", "freezes"]
+why = "Freezing turns a liquid into a solid, like water into ice."
+
+[[practice.question]]
+prompt = "What do we call water when it is a gas?"
+answer = "Water vapor"
+wrong = ["Ice", "Snow", "Juice"]
+why = "Water as a gas is water vapor."
+
+[[practice.question]]
+prompt = "Which of these is a liquid?"
+answer = "Milk"
+wrong = ["A brick", "A coin", "Air"]
+why = "Milk flows and takes the shape of its cup."
+
+[[practice.question]]
+prompt = "An ice cube is left in the sun. What happens?"
+answer = "It melts into water"
+wrong = ["It freezes", "It gets bigger", "It turns into stone"]
+why = "Warmth melts ice from a solid into a liquid."

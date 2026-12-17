@@ -1,0 +1,110 @@
+title = "How plants live"
+summary = "Roots, stems and leaves, and how a plant makes its own food."
+order = 4
+stage = "Next step"
+checked = "2026-12-17"
+
+[[source]]
+title = "OpenStax Biology 2e, 30.1 The Plant Body"
+url = "https://openstax.org/books/biology-2e/pages/30-1-the-plant-body"
+
+[[source]]
+title = "OpenStax Biology 2e, 8.1 Overview of Photosynthesis"
+url = "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis"
+
+[[step]]
+title = "Roots"
+text = "Roots grow down into the soil. They hold the plant in place and take in water and minerals from the soil."
+
+[step.check]
+prompt = "What do roots take in from the soil?"
+answer = "Water and minerals"
+wrong = ["Sunlight", "Oxygen from the sky", "Seeds"]
+why = "Roots take in water and minerals, and hold the plant in place."
+
+[[step]]
+title = "Stems and leaves"
+text = "Above the ground are the stems and leaves. Inside the plant, a tissue called vascular tissue carries water, minerals and sugars to every part. Leaves take in the light."
+
+[[step]]
+title = "Making food"
+text = "A plant makes its own food. It needs light from the Sun, water, and a gas from the air called carbon dioxide. With these it makes sugar, which gives it energy. This is called photosynthesis."
+
+[step.check]
+prompt = "Which of these does a plant need to make its food?"
+answer = "Light, water and carbon dioxide"
+wrong = ["Only soil", "Light, sugar and sand", "Water and darkness"]
+why = "Photosynthesis uses light, water and carbon dioxide."
+
+[[step]]
+kind = "example"
+title = "Mostly in the leaves"
+text = "Photosynthesis mostly happens in the leaves. Leaves have a material called chlorophyll that soaks up light."
+
+[step.check]
+kind = "type"
+prompt = "The material in leaves that soaks up light is called ..."
+answer = "chlorophyll"
+why = "Chlorophyll takes in the light the plant needs."
+
+[[step]]
+kind = "fact"
+title = "Plants give us oxygen"
+text = "When a plant makes its food, it gives off oxygen. Many living things need oxygen."
+
+[practice]
+generator = "written"
+
+[[practice.question]]
+prompt = "Which part of a plant holds it in the ground?"
+answer = "The roots"
+wrong = ["The leaves", "The flowers", "The fruit"]
+why = "Roots anchor the plant in the soil."
+
+[[practice.question]]
+prompt = "Where does photosynthesis mostly happen?"
+answer = "In the leaves"
+wrong = ["In the roots", "In the soil", "In the seeds"]
+why = "Leaves take in the light the plant needs."
+
+[[practice.question]]
+prompt = "What gas does a plant give off when it makes food?"
+answer = "Oxygen"
+wrong = ["Carbon dioxide", "Water vapor", "Smoke"]
+why = "Photosynthesis gives off oxygen."
+
+[[practice.question]]
+prompt = "What gas does a plant take in from the air to make food?"
+answer = "Carbon dioxide"
+wrong = ["Oxygen", "Steam", "Helium"]
+why = "Plants use carbon dioxide, water and light."
+
+[[practice.question]]
+kind = "type"
+prompt = "A plant making its own food from light is called ..."
+answer = "photosynthesis"
+why = "Photo means light: plants use light to make food."
+
+[[practice.question]]
+prompt = "What food does a plant make?"
+answer = "Sugar"
+wrong = ["Salt", "Bread", "Soil"]
+why = "The plant stores the energy of light in sugar."
+
+[[practice.question]]
+prompt = "What carries water to the leaves?"
+answer = "Vascular tissue"
+wrong = ["The wind", "Insects", "The flowers"]
+why = "Vascular tissue carries water, minerals and sugars around the plant."
+
+[[practice.question]]
+prompt = "Which of these does a plant get from the Sun?"
+answer = "Light"
+wrong = ["Water", "Minerals", "Soil"]
+why = "Water and minerals come from the soil; light comes from the Sun."
+
+[[practice.question]]
+kind = "order"
+prompt = "Put these in order, from the bottom of a plant to the top."
+items = ["Roots", "Stem", "Leaves"]
+why = "Roots are in the soil. Stems and leaves grow above the ground."
