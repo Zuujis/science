@@ -1,0 +1,38 @@
+# Publishes this subject as one archive on GitHub Pages (https://zuujis.github.io/<subject>/<subject>.tar.gz), which
+# is where Zuujis Learn downloads it from. Pages allows web pages on other addresses to read the file.
+name: publish
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Publish the archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          name=${GITHUB_REPOSITORY#*/}
+          site=$RUNNER_TEMP/site
+          mkdir "$site"
+          # The app expects everything inside a folder named after the subject.
+          git archive --format=tar --prefix="$name/" HEAD | gzip -9n >"$site/$name.tar.gz"
+          touch "$site/.nojekyll"
+          cd "$site"
+          git init -q -b gh-pages
+          git add -A
+          git -c user.name=Bricru -c user.email=86722911+Bricru@users.noreply.github.com commit -q -m "Publish $GITHUB_SHA"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" gh-pages
